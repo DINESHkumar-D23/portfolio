@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dineshkumar D - Portfolio</title>
+    <!-- Google Fonts for Neo Brutalism -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <!-- Background Animation Elements -->
+    <div class="bg-animated">
+      <div class="marquee-wrapper">
+        <div class="marquee marquee-1">
+          <span>DEVELOPER • ARCHITECT • DEVELOPER • ARCHITECT • DEVELOPER • ARCHITECT • DEVELOPER • ARCHITECT •</span>
+        </div>
+        <div class="marquee marquee-2">
+          <span>CREATIVE • INNOVATIVE • CREATIVE • INNOVATIVE • CREATIVE • INNOVATIVE • CREATIVE • INNOVATIVE •</span>
+        </div>
+        <div class="marquee marquee-3">
+          <span>MERN • AWS • PYTHON • MERN • AWS • PYTHON • MERN • AWS • PYTHON • MERN • AWS • PYTHON •</span>
+        </div>
+        <div class="marquee marquee-4">
+          <span>DINESHKUMAR D • PORTFOLIO • DINESHKUMAR D • PORTFOLIO • DINESHKUMAR D • PORTFOLIO •</span>
+        </div>
+      </div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar neo-box">
+      <div class="logo">DK.</div>
+      <div class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about" class="neo-link">About</a></li>
+        <li><a href="#skills" class="neo-link">Skills</a></li>
+        <li><a href="#projects" class="neo-link">Projects</a></li>
+        <li><a href="#experience" class="neo-link">Experience</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-content neo-box">
+          <div class="badge neo-badge">Hello, World!</div>
+          <h1 class="hero-title">I'm DINESHKUMAR D</h1>
+          <h2 class="hero-subtitle">Software Developer <br/>& Cloud Architect</h2>
+          <p class="hero-desc">Passionate full-stack developer specializing in MERN, AWS, Machine Learning, and creating intelligent systems.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary neo-btn">View Projects</a>
+            <a href="mailto:dineshkumar.d232005@gmail.com" class="btn btn-secondary neo-btn">Contact Me</a>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/DINESHkumar-D23" target="_blank" class="social-btn neo-box"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/dineshkumar-d-b54a21325/" target="_blank" class="social-btn neo-box"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://leetcode.com/u/DINESH-KUMAR-D/" target="_blank" class="social-btn neo-box"><i class="fa-solid fa-code"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section">
+        <h2 class="section-title neo-title">SUMMARY</h2>
+        <div class="about-content neo-card">
+          <ul class="neo-list">
+            <li>Passionate and self-taught Software Developer & Cloud Architect with full-stack web development.</li>
+            <li>Experience in machine learning and IoT-based projects, integrating real-world data with intelligent systems.</li>
+            <li>Strong analytical and problem-solving skills with proven ability to work collaboratively in team environments and deliver quality results under deadlines.</li>
+            <li>Continuously motivated to explore new technologies and drive innovation through creative and efficient solutions.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section">
+        <h2 class="section-title neo-title">SKILLS</h2>
+        <div class="skills-grid">
+          <div class="skill-category neo-card">
+            <h3>Languages & DB</h3>
+            <p>Python, Java, C/C++, SQL, Postgres SQL, MongoDB</p>
+          </div>
+          <div class="skill-category neo-card">
+            <h3>Web Technologies</h3>
+            <p>HTML, CSS, JavaScript, ES6+, EJS, React.js</p>
+          </div>
+          <div class="skill-category neo-card">
+            <h3>Full-Stack & Backend</h3>
+            <p>MERN Stack, REST API Design, Microservices Architecture</p>
+          </div>
+          <div class="skill-category neo-card">
+            <h3>Cloud & DevOps</h3>
+            <p>AWS, Docker, Google Cloud, CI/CD Basics</p>
+          </div>
+          <div class="skill-category neo-card">
+            <h3>Tools & Domains</h3>
+            <p>GitHub, Postman, Figma, Prometheus, Grafana, Machine Learning</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <h2 class="section-title neo-title">PROJECTS</h2>
+        
+        <h3 class="subsection-title">AWS Projects</h3>
+        <div class="projects-grid">
+          <div class="project-card neo-card">
+            <div class="project-header">
+              <h3>Static Job Tracker</h3>
+              <span class="project-date neo-badge">13/07/2025</span>
+            </div>
+            <p>Hosted a static Job Tracker website using Amazon S3 and CloudFront, implementing Lambda@Edge for intelligent URL redirection and global low-latency content delivery.</p>
+          </div>
+          
+          <div class="project-card neo-card">
+            <div class="project-header">
+              <h3>Secure 3-Tier Web App</h3>
+            </div>
+            <p>Designed a secure 3-tier web application using VPC, EC2, Application Load Balancer, RDS, and Auto Scaling, with cross-region disaster recovery for high availability and fault tolerance.</p>
+          </div>
+          
+          <div class="project-card neo-card">
+            <div class="project-header">
+              <h3>Serverless Contact Form</h3>
+            </div>
+            <p>Built a fully serverless contact form using API Gateway, AWS Lambda, and Amazon SES, enabling automated email notifications with zero server maintenance.</p>
+          </div>
+        </div>
+
+        <h3 class="subsection-title mt-4">Full-Stack Projects</h3>
+        <div class="projects-grid">
+          <div class="project-card neo-card">
+            <div class="project-header">
+              <h3>TRUST VAULT</h3>
+              <span class="project-date neo-badge">28/05/2025</span>
+            </div>
+            <ul class="neo-list sm-list">
+              <li>Developed responsive web applications using HTML, CSS, React.js, and designed UI/UX prototypes in Figma (FinTech app).</li>
+              <li>Built Trust Vault, a MERN-based banking dashboard with secure authentication and session management using Node.js and Express.js.</li>
+              <li>Implemented interactive UI components with real-time data updates and integrated MongoDB backend with React frontend.</li>
+            </ul>
+          </div>
+          
+          <div class="project-card neo-card">
+            <div class="project-header">
+              <h3>Algorithm-based E-commerce Engine</h3>
+              <span class="project-date neo-badge">01/12/2025</span>
+            </div>
+            <ul class="neo-list sm-list">
+              <li>Developed an algorithm-based E-commerce recommendation engine using content-based, collaborative, and hybrid filtering techniques.</li>
+              <li>Built data preprocessing and model logic in Python and deployed an interactive interface using Streamlit.</li>
+              <li>System analyzes user behavior for personalized product recommendations.</li>
+            </ul>
+          </div>
+
+          <div class="project-card neo-card">
+            <div class="project-header">
+              <h3>Distributed Blog Platform</h3>
+              <span class="project-date neo-badge">25/04/2026</span>
+            </div>
+            <ul class="neo-list sm-list">
+              <li>Designed and implemented a scalable microservices-based backend system with API Gateway.</li>
+              <li>Built secure authentication using JWT and bcrypt, enabling ownership-based access control.</li>
+              <li>Containerized microservices using Docker & Google Cloud Run, monitored via Prometheus in Grafana.</li>
+            </ul>
+          </div>
+          
+          <div class="project-card neo-card">
+            <div class="project-header">
+              <h3>Smart Resource Allocation</h3>
+              <span class="project-date neo-badge">25/04/2026</span>
+            </div>
+            <ul class="neo-list sm-list">
+              <li>Aram Seivom (Google Solution Challenge 2026): full-stack social impact platform using React, Firebase, and Cloud Functions.</li>
+              <li>Developed an AI-driven report analyzer to classify emergency reports using Gemini API key.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="section">
+        <h2 class="section-title neo-title">EXPERIENCE</h2>
+        <div class="timeline">
+          <div class="timeline-item neo-card">
+            <div class="timeline-date neo-badge">Oct 2025 – Nov 2025</div>
+            <h3>Infosys Springboard AI Virtual Internship 6.0</h3>
+          </div>
+          <div class="timeline-item neo-card">
+            <div class="timeline-date neo-badge">Dec 2025 – Feb 2026</div>
+            <h3>CDW Data Engineering workshop</h3>
+          </div>
+        </div>
+
+        <h2 class="section-title neo-title mt-4">EDUCATION</h2>
+        <div class="education-card neo-card">
+          <div class="education-badge-wrapper">
+            <div class="education-pin"></div>
+            <div class="education-date">Sep 2023 - 2027</div>
+          </div>
+          <h3 class="education-title">Bachelor of Engineering (B.E) - Mechatronics Engineering</h3>
+          <p class="education-subtitle">Sri Krishna College of Engineering and Technology, Coimbatore</p>
+          <p class="education-cgpa">Current CGPA: 8.3 / 10</p>
+        </div>
+
+        <h3 class="subsection-title mt-4">Certifications & Achievements</h3>
+        <div class="certifications neo-card">
+          <ul class="neo-list">
+            <li>DSA using c/c++ (Udemy) - by Abdul Bari</li>
+            <li>MERN (Udemy) - by Angela Yu</li>
+            <li>UI/UX - Google</li>
+            <li>AWS - CLOUD PRACTITIONER - AWS certificate</li>
+            <li>Udacity & AWS AI Practitioner Challenge</li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+    
+    <footer class="footer neo-box">
+      <p>&copy; 2024 Dineshkumar D. | <a href="mailto:dineshkumar.d232005@gmail.com" style="color: white; text-decoration: underline;">dineshkumar.d232005@gmail.com</a></p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
